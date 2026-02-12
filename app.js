@@ -22,4 +22,4 @@ btn.addEventListener( "click" , () => {
 
     const media = (a + b + c) / 3;
     saida.textContent = `Média: ${media.toFixed(2)}`;
-});
+})
